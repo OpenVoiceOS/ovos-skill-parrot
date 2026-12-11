@@ -116,10 +116,9 @@ class ParrotSkill(ConversationalSkill):
 
         self.parrot_sessions[sess.session_id]["parrot"] = True
         self.speak_dialog("parrot_start")
-        if sess.session_id == "default":
-            self.gui["running"] = True
-            self.gui.show_page("parrot", override_idle=True)
-            # TODO - enable hybrid listening mode while parrot is on
+        self.gui["running"] = True
+        self.gui.show_page("parrot", override_idle=True)
+        # TODO - enable hybrid listening mode while parrot is on
 
     @intent_handler("stop_parrot.intent")
     def handle_stop_parrot_intent(self, message):
@@ -168,8 +167,7 @@ class ParrotSkill(ConversationalSkill):
                 self.parrot_sessions[session.session_id]["parrot"]:
             self.parrot_sessions[session.session_id]["parrot"] = False
             self.speak_dialog("parrot_stop")
-            if session.session_id == "default":
-                self.gui["running"] = False
-                self.gui.release()
+            self.gui["running"] = False
+            self.gui.release()
             return True
         return False
