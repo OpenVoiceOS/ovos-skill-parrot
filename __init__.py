@@ -168,6 +168,11 @@ class ParrotSkill(ConversationalSkill):
             self.parrot_sessions[session.session_id]["parrot"] = False
             self.speak_dialog("parrot_stop")
             self.gui["running"] = False
-            self.gui.release()
+            if session.session_id == "default":
+                self.gui.release()
+            else:
+                # release() also emits mycroft.gui.screen.close with no session,
+                # which closes the page of the "default" session
+                self.gui.clear()
             return True
         return False

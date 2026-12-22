@@ -1,7 +1,6 @@
 import json
 from unittest import TestCase
 
-import pytest
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import Session
 from ovos_utils.fakebus import FakeBus
@@ -59,22 +58,16 @@ class TestGuiForEverySession(TestCase):
                  if t == "gui.page.show"]
         self.assertEqual(shown, [("satellite", ["parrot"])])
 
-    @pytest.mark.xfail(strict=True, raises=AssertionError,
-                       reason="ovos-skill-parrot#187")
     def test_satellite_stop_intent_leaves_the_local_screen(self):
         self._end_satellite(STOP_INTENT)
         self.assertEqual(self._closing_frames(),
                          [("gui.clear.namespace", "satellite")])
 
-    @pytest.mark.xfail(strict=True, raises=AssertionError,
-                       reason="ovos-skill-parrot#187")
     def test_satellite_stop_leaves_the_local_screen(self):
         self._end_satellite(STOP)
         self.assertEqual(self._closing_frames(),
                          [("gui.clear.namespace", "satellite")])
 
-    @pytest.mark.xfail(strict=True, raises=AssertionError,
-                       reason="ovos-skill-parrot#187")
     def test_satellite_deactivate_leaves_the_local_screen(self):
         self._end_satellite(DEACTIVATE)
         self.assertEqual(self._closing_frames(),
