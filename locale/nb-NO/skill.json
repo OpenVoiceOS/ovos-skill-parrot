@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-parrot.openvoiceos",
+  "source": "https://github.com/OpenVoiceOS/ovos-skill-parrot",
+  "name": "Papegøye",
+  "description": "Gjør OpenVoiceOS til en ekko-papegøye! Få OVOS til å gjenta hva du vil.",
+  "examples": [
+    "Si god natt, Gracie",
+    "gjenta det var en gang en midnatt trist, mens jeg grublet, svak og trett",
+    "si jeg kan si hva du vil!",
+    "Gjenta det du nettopp sa",
+    "Gjenta det",
+    "Kan du gjenta det?",
+    "Hva sa jeg nettopp?",
+    "Fortell meg hva jeg nettopp sa.",
+    "start papegøye",
+    "stopp papegøye"
+  ],
+  "tags": [
+    "papegøye",
+    "ekko",
+    "repeater",
+    "underholdning"
+  ]
+}
