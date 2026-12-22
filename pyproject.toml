@@ -15,7 +15,7 @@ keywords = ["ovos", "skill", "plugin"]
 requires-python = ">=3.9"
 dependencies = [
     "ovos-bus-client>=2.11.30a1,<3.0.0",
-    "ovos-workshop>=8.0.0,<10.0.0",
+    "ovos-workshop>=8.2.1a1,<10.0.0",
 ]
 
 [project.optional-dependencies]
