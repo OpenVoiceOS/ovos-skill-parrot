@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.2a1](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.11.2a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-parrot/compare/0.11.1a3...0.11.2a1)
+
+**Merged pull requests:**
+
+- fix: show GUI pages for every session [\#187](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/187) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.11.1a3](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.11.1a3) (2026-10-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-parrot/compare/0.11.1a2...0.11.1a3)
@@ -353,7 +361,6 @@
 **Merged pull requests:**
 
 - fix: rename bare lang code locale directories [\#86](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/86) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
-- Add French parrot locale [\#85](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/85) ([goldyfruit](https://github.com/goldyfruit))
 
 ## [0.1.26a4](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.1.26a4) (2025-12-22)
 
