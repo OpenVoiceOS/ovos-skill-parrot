@@ -1,57 +1,56 @@
-# <img src='./icon.png' card_color='#40DBB0' width='50' height='50' style='vertical-align:bottom'/> Parrot
+# Parrot
+<!-- agent-hint
+covers: what the Parrot skill does, its install, its voice commands and its settings
+source: __init__.py, locale/, pyproject.toml
+generated: no
+verify: python3 docs/check_examples.py
+see: docs/index.md
+-->
 
-Repeat any phrase back in the OpenVoiceOS voice.
-
-## About
-
-This skill repeats a phrase you speak, or repeats the most recent transcription or text-to-speech output from OpenVoiceOS.
+This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill says your words back to you. It speaks a sentence that you give, repeats your earlier sentence or its latest reply, and has a parrot mode that echoes each sentence.
 
 ## Install
 
-    pip install ovos-skill-parrot
+```bash
+uv pip install --prerelease=allow ovos-skill-parrot
+```
 
-## Usage
+The `--prerelease=allow` flag is necessary because the stable release of the package does not have the behaviour that these pages describe.
 
-    "Hey Mycroft, start parrot"
-    "hello"
-    hello
-    "what"
-    what
-    "who are you"
-    who are you
-    "Stop parrot"
+Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The skill needs no internet connection and no display. The skill ID is `ovos-skill-parrot.openvoiceos`.
 
-## Examples
+## What to say
 
-* "say Goodnight, Gracie"
-* "repeat Once upon a midnight dreary, while I pondered, weak and weary, Over
-  many a quaint and curious volume of forgotten lore"
-* "speak I can say anything you'd like!"
-* "Repeat what you just said"
-* "Repeat that"
-* "Can you repeat that?"
-* "What did I just say?"
-* "Tell me what I just said."
-* "start parrot"
-* "stop parrot"
+| You say | Result | It answers |
+|---|---|---|
+| "say Goodnight, Gracie" | The skill speaks the words after "say". | Your words. |
+| "repeat that" | The skill says its latest reply again. | "I said, {tts}" |
+| "what did I just say?" | The skill tells you your earlier sentence. | "You just said, {stt}." |
+| "did you hear me?" | The skill confirms your earlier sentence. | "Yes." and "You just said, {stt}." |
+| "start parrot" | Parrot mode starts. Each sentence comes back. | "Parrot mode on" |
+| "stop parroting" | Parrot mode stops. | "Parrot mode off" |
+
+The skill picks one reply at random from the dialog file of the language. To start parrot mode in other languages, say "ativa o modo papagaio" (pt-PT) or "active le mode perroquet" (fr-FR). To ask for your earlier sentence in German, say "was habe ich gerade gesagt?" (de-DE).
+
+## Settings
+
+The skill has no settings.
+
+## Documentation
+
+| Page | What you get there |
+|---|---|
+| [Voice commands](docs/voice-commands.md) | Each intent, its replies, the repeat rules and the languages |
+| [Parrot mode](docs/parrot-mode.md) | How to start and stop parrot mode, and what it repeats |
+| [Bus messages](docs/bus-messages.md) | The messages that the skill reads and sends, and the data that it keeps |
+| [OVOS technical manual: fun skills](https://openvoiceos.github.io/beta-technical-manual/skill-examples-fun/) | The skill among the other fun skills of OpenVoiceOS |
 
 ## Credits
 
 - JarbasAl
-- [MatthewScholefield/skill-repeat-recent](https://github.com/MatthewScholefield/skill-repeat-recent)
-
-## Category
-
-**Entertainment**
-
-## Related projects
-
-- [OpenVoiceOS/OpenVoiceOS](https://github.com/OpenVoiceOS/OpenVoiceOS) — the OpenVoiceOS platform this skill runs on
+- [MatthewScholefield/skill-repeat-recent](https://github.com/MatthewScholefield/skill-repeat-recent), for the repeat commands
+- [MycroftAI/skill-speak](https://github.com/MycroftAI/skill-speak), for the "say" command
 
 ## License
 
-Apache-2.0
-
-# Tutorial
-
-# Debug
+[Apache-2.0](LICENSE)
