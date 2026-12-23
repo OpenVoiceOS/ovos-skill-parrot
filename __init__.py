@@ -60,7 +60,8 @@ class ParrotSkill(ConversationalSkill):
         self.parrot_sessions[sess.session_id]["tts_timestamp"] = monotonic()
 
     # Intents
-    @intent_handler("speak.intent")
+    # "dis-moi quel temps il fait", "diz-me que horas são": a question to another skill
+    @intent_handler("speak.intent", voc_blacklist=["tell_me"])
     def handle_speak(self, message):
         # replaces https://github.com/MycroftAI/skill-speak
         repeat = message.data.get("sentence", "").strip()
