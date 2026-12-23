@@ -14,7 +14,7 @@ authors = [
 keywords = ["ovos", "skill", "plugin"]
 requires-python = ">=3.9"
 dependencies = [
-    "ovos-bus-client>=2.11.30a1,<3.0.0",
+    "ovos-bus-client>=2.12.4a1,<3.0.0",
     "ovos-workshop>=8.2.1a1,<10.0.0",
 ]
 
@@ -24,7 +24,7 @@ test = [
     "pytest-cov>=2.8.1",
     "ovoscope>=1.12.1a1",
     "ovos-m2v-pipeline>=0.37.3a1",
-    "ovos-bus-client>=2.11.30a1,<3.0.0",
+    "ovos-bus-client>=2.12.4a1,<3.0.0",
     "ovos-core[plugins,lgpl]>=2.0.0a1",
 ]
 
