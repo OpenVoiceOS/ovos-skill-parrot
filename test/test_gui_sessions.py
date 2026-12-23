@@ -58,20 +58,23 @@ class TestGuiForEverySession(TestCase):
                  if t == "gui.page.show"]
         self.assertEqual(shown, [("satellite", ["parrot"])])
 
-    def test_satellite_stop_intent_leaves_the_local_screen(self):
+    def test_satellite_stop_intent_closes_only_its_screen(self):
         self._end_satellite(STOP_INTENT)
         self.assertEqual(self._closing_frames(),
-                         [("gui.clear.namespace", "satellite")])
+                         [("gui.clear.namespace", "satellite"),
+                          ("mycroft.gui.screen.close", "satellite")])
 
-    def test_satellite_stop_leaves_the_local_screen(self):
+    def test_satellite_stop_closes_only_its_screen(self):
         self._end_satellite(STOP)
         self.assertEqual(self._closing_frames(),
-                         [("gui.clear.namespace", "satellite")])
+                         [("gui.clear.namespace", "satellite"),
+                          ("mycroft.gui.screen.close", "satellite")])
 
-    def test_satellite_deactivate_leaves_the_local_screen(self):
+    def test_satellite_deactivate_closes_only_its_screen(self):
         self._end_satellite(DEACTIVATE)
         self.assertEqual(self._closing_frames(),
-                         [("gui.clear.namespace", "satellite")])
+                         [("gui.clear.namespace", "satellite"),
+                          ("mycroft.gui.screen.close", "satellite")])
 
     def test_local_stop_closes_the_local_screen(self):
         for msg_type in (STOP_INTENT, STOP, DEACTIVATE):
