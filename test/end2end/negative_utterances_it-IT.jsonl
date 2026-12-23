@@ -4,3 +4,5 @@
 {"utterance": "alza il volume", "lang": "it-IT", "machine_generated": true, "needs_manual": true}
 {"utterance": "che ore sono", "lang": "it-IT", "machine_generated": true, "needs_manual": true}
 {"utterance": "raccontami una barzelletta", "lang": "it-IT", "machine_generated": true, "needs_manual": true}
+{"utterance": "dimmi quando sorge il sole", "lang": "it-IT", "machine_generated": true, "needs_manual": true}
+{"utterance": "dimmi il livello del volume", "lang": "it-IT", "machine_generated": true, "needs_manual": true}

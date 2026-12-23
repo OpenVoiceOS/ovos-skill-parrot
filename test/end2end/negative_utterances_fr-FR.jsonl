@@ -5,3 +5,5 @@
 {"utterance": "quelle heure est-il", "lang": "fr-FR", "machine_generated": true, "needs_manual": true}
 {"utterance": "raconte-moi une blague", "lang": "fr-FR", "machine_generated": true, "needs_manual": true}
 {"utterance": "what's the weather", "lang": "fr-FR", "machine_generated": false, "needs_manual": false}
+{"utterance": "dis-moi quel temps il fait", "lang": "fr-FR", "machine_generated": true, "needs_manual": true}
+{"utterance": "dis-moi le niveau du volume", "lang": "fr-FR", "machine_generated": true, "needs_manual": true}
