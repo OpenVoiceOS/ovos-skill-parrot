@@ -37,6 +37,8 @@ The skill speaks through the `speak` methods of `ovos-workshop`. For the screen,
 | `gui.clear.namespace` | Parrot mode stops. |
 | `mycroft.gui.screen.close` | Parrot mode stops. |
 
+The skill has one set of GUI data for all sessions. Thus, when two sessions are in parrot mode, the stop of the second session can send no `gui.value.set`.
+
 ## Data that the skill keeps
 
 The skill keeps one record for each session, in memory:
