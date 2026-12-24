@@ -15,7 +15,7 @@ This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill says your words back to
 uv pip install --prerelease=allow ovos-skill-parrot
 ```
 
-The `--prerelease=allow` flag is necessary because the stable release of the package does not have the behaviour that these pages describe.
+The `--prerelease=allow` flag is necessary because these pages describe the prerelease. The stable release has fewer languages, and it shows the parrot page only on the local device.
 
 Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The skill needs no internet connection and no display. The skill ID is `ovos-skill-parrot.openvoiceos`.
 
