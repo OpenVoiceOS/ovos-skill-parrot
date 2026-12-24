@@ -56,7 +56,7 @@ When the session has no earlier sentence or no reply, the `{stt}` or `{tts}` par
 - `repeat_stt` answers "A while ago you said, {stt}." or "The last thing you said was {stt}." when the stored time is more than 120 seconds old.
 - `did_you_hear_me` says "Yes." only when the stored time is less than 60 seconds old.
 
-The stored time is the time of your latest sentence. A spoken question is that sentence. Thus a spoken question normally gets the recent answer, also when the earlier sentence is old.
+The stored time is the time of your latest sentence. A spoken question is that sentence. Thus a spoken question normally gets the recent answer, also when the earlier sentence is old. This limit is [issue #195](https://github.com/OpenVoiceOS/ovos-skill-parrot/issues/195).
 
 ## Languages
 

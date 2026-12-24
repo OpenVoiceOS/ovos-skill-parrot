@@ -35,7 +35,7 @@ Two en-US lines of `stop_parrot.intent` do not have the two things. The skill re
 - "quit parroting"
 - "stop copying me"
 
-Other languages have more lines like these. In pt-BR, it-IT and pl-PL, no line of `stop_parrot.intent` has the two things. The default pipeline puts the stop step before the converse step. Thus the stop command of OpenVoiceOS also works in these languages.
+Other languages have more lines like these. In pt-BR, it-IT and pl-PL, no line of `stop_parrot.intent` has the two things. The default pipeline puts the stop step before the converse step. Thus the stop command of OpenVoiceOS also works in these languages. This limit is [issue #194](https://github.com/OpenVoiceOS/ovos-skill-parrot/issues/194).
 
 Parrot mode also ends in these cases:
 
