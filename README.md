@@ -7,7 +7,7 @@ verify: python3 docs/check_examples.py
 see: docs/index.md
 -->
 
-This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill says your words back to you. It speaks a sentence that you give, repeats your earlier sentence or its latest reply, and has a parrot mode that echoes each sentence.
+This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill says your words back to you. It speaks a sentence that you give. It repeats your earlier sentence or the latest reply of OpenVoiceOS. Its parrot mode echoes each sentence.
 
 ## Install
 
@@ -24,7 +24,7 @@ Run the command in the environment that runs OpenVoiceOS, then restart OpenVoice
 | You say | Result | It answers |
 |---|---|---|
 | "say Goodnight, Gracie" | The skill speaks the words after "say". | Your words. |
-| "repeat that" | The skill says its latest reply again. | "I said, {tts}" |
+| "repeat that" | The skill says the latest reply of OpenVoiceOS again, from any skill. | "I said, {tts}" |
 | "what did I just say?" | The skill tells you your earlier sentence. | "You just said, {stt}." |
 | "did you hear me?" | The skill confirms your earlier sentence. | "Yes." and "You just said, {stt}." |
 | "start parrot" | Parrot mode starts. Each sentence comes back. | "Parrot mode on" |

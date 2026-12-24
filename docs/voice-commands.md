@@ -16,7 +16,7 @@ Each intent has a `.intent` file in `locale/<lang>/`. The examples and the repli
 | Intent file | Example | What the skill does | Replies |
 |---|---|---|---|
 | `speak.intent` | "say Goodnight, Gracie" | Speaks the words in the `{sentence}` slot. | Your words. |
-| `repeat_tts.intent` | "repeat that" | Says its latest reply again. | "I just said, {tts}" or "I said, {tts}" |
+| `repeat_tts.intent` | "repeat that" | Says the latest reply of OpenVoiceOS again, from any skill. | "I just said, {tts}" or "I said, {tts}" |
 | `repeat_stt.intent` | "what did I just say?" | Tells you your earlier sentence. | "You just said, {stt}." or "You said, {stt}." |
 | `did_you_hear_me.intent` | "did you hear me?" | Confirms your earlier sentence. | "Yes." or "Yeah.", then "You just said, {stt}." |
 | `start_parrot.intent` | "start parrot" | Turns [parrot mode](parrot-mode.md) on. | "Parrot mode on" |

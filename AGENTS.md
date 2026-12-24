@@ -1,6 +1,6 @@
 # AGENTS.md: ovos-skill-parrot
 
-An OpenVoiceOS skill that says the user's words back: on request, or in a parrot mode that lasts until the user stops it.
+An OpenVoiceOS skill that says the user's words back, on request or in a parrot mode.
 
 ## Map
 
@@ -33,8 +33,7 @@ python3 docs/check_examples.py                # docs against the source
 
 - Each locale with `.intent` files has a `test/end2end/golden_utterances_<lang>.jsonl`.
 - Each `negative_utterances_<lang>.jsonl` has a golden file of the same language.
-- A golden row reaches its intent. A negative row reaches no intent of this skill.
-- The routing rate is 0.70 or more (`ovoscope_min_routing_rate` in `pyproject.toml`).
+- The routing rate of the end-to-end tests is 0.70 or more (`ovoscope_min_routing_rate` in `pyproject.toml`). A golden row that misses its intent, or a negative row that reaches an intent of this skill, counts as a misroute. Its test is skipped, not failed.
 - An example line of `speak.intent` that matches `speak` must give a `sentence` value.
 - The installed skill has the same locale files as the checkout (`test_golden_utterances.py`).
 - A GUI message goes to the session that started or stopped parrot mode (`test/test_gui_sessions.py`).

@@ -44,6 +44,10 @@ Parrot mode also ends in these cases:
 
 The skill then answers with a line of `parrot_stop.dialog`, for example "Parrot mode off". When parrot mode is off and `stop_parrot.intent` matches, the skill answers "I am not in parrot mode".
 
+By default, the converse step offers a sentence only to a skill that was in use during the last 300 seconds. Each sentence that the skill repeats starts this time again. The key `skills.converse.timeout` of the OpenVoiceOS configuration sets this limit.
+
+After a longer silence, the skill does not repeat your sentences, and it does not say that parrot mode is off. Say "start parrot" to continue. The parrot mode flag stays on. Thus the echo also starts again after another intent of this skill, such as "repeat that".
+
 ## Screen
 
 When parrot mode starts, the skill sends the GUI page `parrot` to the session that asked. When parrot mode stops, the skill releases the page.

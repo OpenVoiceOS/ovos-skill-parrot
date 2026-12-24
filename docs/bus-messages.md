@@ -32,6 +32,7 @@ The skill speaks through the `speak` methods of `ovos-workshop`. For the screen,
 
 | Message | When |
 |---|---|
+| `gui.value.set` | Parrot mode starts or stops. The field `running` is `true` or `false`. |
 | `gui.page.show` | Parrot mode starts. |
 | `gui.clear.namespace` | Parrot mode stops. |
 | `mycroft.gui.screen.close` | Parrot mode stops. |
