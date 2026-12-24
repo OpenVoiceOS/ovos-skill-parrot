@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.3a2](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.11.3a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-parrot/compare/0.11.3a1...0.11.3a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#196](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/196) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.11.3a1](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.11.3a1) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-parrot/compare/0.11.2a1...0.11.3a1)
@@ -360,7 +368,6 @@
 - translate\(fa-IR\): update speak.intent [\#93](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/93) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
 - translate\(fa-IR\): update repeat.stt.intent [\#92](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/92) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
 - translate\(fa-IR\): update nothing.dialog [\#91](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/91) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
-- translate\(fa-IR\): update did.you.hear.me.intent [\#89](https://github.com/OpenVoiceOS/ovos-skill-parrot/pull/89) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
 
 ## [0.1.27a1](https://github.com/OpenVoiceOS/ovos-skill-parrot/tree/0.1.27a1) (2026-03-24)
 
